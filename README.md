@@ -65,7 +65,7 @@ The Unity build output and generated cache folders are not included. Unity recre
 
 ## Credits
 
-Course project by Baobussakorn Chareontham, Piamsiri Kasemsomjai, Natdanai Changkan, and Puthimeth Boonpom (R19). The poster credits Visual Studio, Unity 6, and Procreate. Third-party art and audio assets remain subject to their original creators' licenses.
+Course project by Buabussakorn Chareontham, Piamsiri Kasemsomjai, Natdanai Changkan, and Puthimeth Boonpom (R19). The poster credits Visual Studio, Unity 6, and Procreate. Third-party art and audio assets remain subject to their original creators' licenses.
 
 ## Project information
 
